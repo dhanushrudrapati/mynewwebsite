@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel List</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Header */
+    .header {
+      background: #003580;
+      color: white;
+      padding: 15px 20px;
+      font-size: 20px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+    }
+    .header button {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 18px;
+      margin-right: 10px;
+      cursor: pointer;
+    }
+
+    /* Search Bar */
+    .search-bar {
+      background: white;
+      margin: 15px;
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      display: flex;
+      align-items: center;
+    }
+    .search-bar input {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+    }
+
+    /* Hotel List */
+    .hotel-list {
+      padding: 10px;
+    }
+    .hotel-card {
+      background: white;
+      border-radius: 10px;
+      display: flex;
+      margin-bottom: 15px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .hotel-card img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+    }
+    .hotel-info {
+      padding: 10px;
+      flex: 1;
+    }
+    .hotel-info h3 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    .stars {
+      color: gold;
+      font-size: 14px;
+    }
+    .rating {
+      background: #003580;
+      color: white;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 14px;
+      margin-right: 5px;
+    }
+    .review-text {
+      font-size: 14px;
+      color: #444;
+    }
+    .location {
+      font-size: 14px;
+      color: #777;
+      margin-top: 5px;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 600px) {
+      .hotel-card {
+        flex-direction: column;
+      }
+      .hotel-card img {
+        width: 100%;
+        height: 180px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+  <button onclick="window.location.href='hotal1.html'">←</button>
+  Booking.com
+</div>
+
+  <div>
+    <h1>Mumbai</h1>
+  </div>
+
+  <div class="hotel-list">
+    <!-- Hotel 1 -->
+    <div class="hotel-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOiV-zO8KiAssWgdTgs5duPvyZJ-wFt_R9Kg&s" alt="Sangam Hotel">
+      <div class="hotel-info">
+        <h3>Sangam Hotel, mumbai</h3>
+        <div class="stars">⭐⭐⭐⭐</div>
+        <div><span class="rating">8.0</span> <span class="review-text">Very good · 398 reviews</span></div>
+        <div class="location">📍 mumbai · 3.4 km from centre</div>
+      </div>
+    </div>
+
+    <!-- Hotel 2 -->
+    <div class="hotel-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLE3Ox_gGbVQ-NDpBj80mwADOhksGI7Zey9WPLZhKAs3HSrL_BWHlnPMY&s=10" alt="Great Trails Hotel">
+      <div class="hotel-info">
+        <h3>Great Trails Riverview mumbai</h3>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <div><span class="rating">8.6</span> <span class="review-text">Fabulous · 502 reviews</span></div>
+        <div class="location">📍mumbai · 4.7 km from centre</div>
+      </div>
+    </div>
+
+    <!-- Hotel 3 -->
+    <div class="hotel-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzZsA0dIYmhMupTGZ-pTH1_x-OgtQlHuE-XJyc5f343UmpkSQjo5lUt0LF&s=10" alt="Hotel Gnanam">
+      <div class="hotel-info">
+        <h3>Hotel Gnanam</h3>
+        <div class="stars">⭐⭐⭐</div>
+        <div><span class="rating">8.0</span> <span class="review-text">Very good · 451 reviews</span></div>
+        <div class="location">📍 mumbai · 1.9 km from centre</div>
+      </div>
+    </div>
+  </div>
+
+
+
+</body>
+</html>

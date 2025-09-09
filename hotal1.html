@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking.com Clone</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #003580;
+      color: white;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 1.5em;
+      font-weight: bold;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration:underline;
+      font-size: 1em;
+    }
+    .hero {
+      background: #003580;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .hero h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    .search-box {
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      width: 80%;
+      max-width: 900px;
+      border-radius: 8px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .search-box input, .search-box select, .search-box button {
+      padding: 10px;
+      font-size: 1em;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .search-box button {
+      background: #0071c2;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    .features {
+      display: flex;
+      justify-content: space-around;
+      margin: 40px 0;
+      text-align: center;
+    }
+    .feature {
+      width: 30%;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Hotel-Booking.com</div>
+    <nav>
+      
+      <a href="#">Login</a>
+      
+    </nav>
+  </header>
+  <section class="hero">
+    <h1>Find your next stay</h1>
+    <p>Search low prices on hotels, homes and much more...</p>
+  
+    </select>
+    
+  </section>
+  <section class="features">
+    <div class="feature">
+      <h3>Book now, pay at the property</h3>
+      <p>FREE cancellation on most rooms</p>
+    </div>
+    <div class="feature">
+      <h3>2+ million properties worldwide</h3>
+      <p>Hotels, guest houses, apartments</p>
+    </div>
+    <div class="feature">
+      <h3>Trusted customer service</h3>
+      <p>Available 24/7 for your help</p>
+    </div>
+  </section>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trending Destinations</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 0;
+    }
+
+    .trending {
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .trending h2 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    .trending p {
+      margin: 5px 0 20px;
+      color: #555;
+    }
+
+    .destination-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    .card {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      height: 200px; /* Fix card height */
+    }
+
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; /* Crop images nicely */
+      border-radius: 10px;
+    }
+
+    .card span {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(0,0,0,0.6);
+      color: white;
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    /* Tablet screens */
+    @media (max-width: 900px) {
+      .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Mobile screens */
+    @media (max-width: 600px) {
+      .destination-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="trending">
+    <h2>Trending destinations</h2>
+    <p>Most popular choices for travellers from India</p>
+    <div class="destination-grid">
+<a href="file:///C:/dhanush/delhi.html">
+      <div class="card">
+        <img src="https://media.tacdn.com/media/attractions-splice-spp-674x446/12/45/78/38.jpg" alt="New Delhi">
+        <span>New Delhi 🇮🇳</span>
+      </div>
+</a>
+
+<a href="file:///C:/dhanush/bangl.html">
+      <div class="card">
+        <img src="https://propertysimplify.com/wp-content/uploads/2025/02/Bangalore-Real-Estate-Investment.jpg" alt="Bengaluru">
+        <span>Bengaluru 🇮🇳</span>
+      </div>
+</a>
+
+<a href="file:///C:/dhanush/mumbai.html">
+    <div class="card">
+        <img src="https://cdn.britannica.com/26/84526-050-45452C37/Gateway-monument-India-entrance-Mumbai-Harbour-coast.jpg" alt="Mumbai">
+        <span>Mumbai 🇮🇳</span>
+      </div>
+</a>
+
+<a href="file:///C:/dhanush/chennai.html">
+    <div class="card">
+        <img src="https://vj-prod-website-cms.s3.ap-southeast-1.amazonaws.com/1765681589chennai-1696645169332.jpg" alt="Chennai">
+        <span>Chennai 🇮🇳</span>
+      </div>
+</a>
+
+<a href="file:///C:/dhanush/vara.html">
+   <div class="card">
+        <img src="https://e6gv7tfy9d2.exactdn.com/wp-content/uploads/2019/07/23995CF6-B136-4651-B104-7C0D46C2AB62.jpg?strip=all&lossy=1&fit=1020%2C765&ssl=1" alt="Varanasi">
+        <span>Varanasi 🇮🇳</span>
+      </div>
+</a>
+    </div>
+  </section>
+
+</body>
+</html>
